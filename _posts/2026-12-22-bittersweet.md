@@ -1,6 +1,6 @@
 ---
 title: "An hour, and a little bit of grief"
-description: "Years ago I spent many hours on a website that came out just okay. This one took an hour, and it's far more elegant."
+description: "Years ago, I spent many hours on this website and it came out kind of laughable. Then one hour with AI produced something far more elegant and beautiful."
 topic: AI
 art: /assets/art/hourglass.svg
 ---
@@ -17,7 +17,7 @@ This time I vibe coded the improvements with Claude, and in a matter of an hour 
 
 Human nature gravitates toward the easy thing, and there used to be a tradeoff, because the easy way usually got you a worse result. In this case the easy way produced the better one, and I'm still not sure how I feel about that.
 
-I took a lot of pride in that old site because I built it on my own volition, with my own knowledge and whatever resources I could find. I'm not claiming to be a phenomenal coder, but getting stuck and working my way out of it taught me how things fit together. I think someone starting today has a high probability of never learning those fundamentals, because we've moved so far away from needing them.
+I took a lot of pride in that old site because I built it of my own volition, with my own knowledge and whatever resources I could find. I'm not claiming to be a phenomenal coder, but getting stuck and working my way out of it taught me how things fit together. I think someone starting today has a high probability of never learning those fundamentals, because we've moved so far away from needing them.
 
 ![A drafting table under a lamp. The left half of the bridge on the plan is drawn by hand, and the right half has become a network of stars](/assets/art/drafting-table.svg){: width="1440" height="620"}
 

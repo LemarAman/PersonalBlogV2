@@ -32,7 +32,7 @@ h1, h2, h3, h4 { font-family: var(--display); font-weight: 600; line-height: 1.2
 .intro h1 { font-size: clamp(30px, 3.3vw, 46px); line-height: 1.08; letter-spacing: -0.02em; }
 .intro p { max-width: 54ch; margin: 16px 0 0; font-size: 18px; color: var(--soft); }
 .more { display: inline-block; padding: 8px 0; color: var(--gold); }
-#sky { flex: 0 1 350px; min-width: 260px; margin: calc(clamp(130px, 25vh, 260px) * -0.72) 0 0; position: relative; }
+#sky { flex: 0 1 372px; min-width: 260px; margin: calc(clamp(130px, 25vh, 260px) * -0.8) 0 0; position: relative; }
 #sky svg { display: block; width: 100%; height: auto; overflow: visible; }
 
 #writing { padding-top: clamp(16px, 2.5vh, 28px); }

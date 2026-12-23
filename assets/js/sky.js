@@ -26,7 +26,7 @@
       const r = (90 - alt / RAD) / 90 * RADIUS;
       P[name] = { x: 250 - r * Math.sin(az), y: 250 - r * Math.cos(az), size: Math.max(1.3, 4.6 - mag * 1.05), fill: COLOURS[colour] || '#f3f5fb', r };
     }
-    let svg = '<circle cx="250" cy="250" r="254" fill="#1a1e29"/>';
+    let svg = '<circle cx="250" cy="250" r="280" fill="#1a1e29"/>';
     [[226, '#8a93a8'], [150.7, '#3a4256'], [75.3, '#3a4256']].forEach(([r, s]) => { svg += `<circle cx="250" cy="250" r="${r}" fill="none" stroke="${s}"/>`; });
     for (let i = 0; i < 72; i++) {
       const a = i * 5 * RAD, inner = i % 6 ? 221 : 214;
@@ -45,14 +45,14 @@
       taken.push(box);
       svg += `<text x="${box[0].toFixed(1)}" y="${(box[1] + 13).toFixed(1)}" fill="#c9cedb" font-size="16">${name}</text>`;
     }
-    svg += '<g fill="#e8e9ee" font-size="17" font-weight="600" text-anchor="middle"><text x="250" y="18">N</text><text x="250" y="495">S</text><text x="10" y="255">E</text><text x="489" y="255">W</text></g>';
+    svg += '<g fill="#e8e9ee" font-size="17" font-weight="600" text-anchor="middle"><text x="250" y="-1">N</text><text x="250" y="517">S</text><text x="-10" y="256">E</text><text x="510" y="256">W</text></g>';
     // The caption runs along the rim: the place to the left of S, the date and time to the right.
-    svg += '<path id="rim-left" d="M8.9 292.5A245 245 0 0 0 233 494.4" fill="none"/><path id="rim-right" d="M267 494.4A245 245 0 0 0 491.1 292.5" fill="none"/><g fill="#b9bfce" font-size="20" text-anchor="middle"><text><textPath class="where" href="#rim-left" startOffset="50%"></textPath></text><text><textPath class="when-now" href="#rim-right" startOffset="50%"></textPath></text></g>';
-    figure.querySelector('div').innerHTML = `<svg viewBox="0 0 500 504" role="img" aria-label="Star chart">${svg}</svg>`;
+    svg += '<path id="rim-left" d="M-18.7 292.6A272 272 0 0 0 226.3 521.0" fill="none"/><path id="rim-right" d="M273.7 521.0A272 272 0 0 0 518.7 292.6" fill="none"/><g fill="#e8e9ee" font-size="20" font-weight="600" text-anchor="middle"><text><textPath class="where" href="#rim-left" startOffset="50%"></textPath></text><text><textPath class="when-now" href="#rim-right" startOffset="50%"></textPath></text></g>';
+    figure.querySelector('div').innerHTML = `<svg viewBox="-28 -28 556 556" role="img" aria-label="Star chart">${svg}</svg>`;
     if (!place) return;
     const when = new Intl.DateTimeFormat('en-US', { timeZone: place.zone, month: 'long', day: 'numeric', hour: 'numeric', minute: '2-digit' }).format(now);
     figure.querySelector('svg').setAttribute('aria-label', `Star chart of the sky above ${place.name} on ${when}`);
-    const where = figure.querySelector('.where'), room = 290;
+    const where = figure.querySelector('.where'), room = 330;
     where.textContent = `The stars above ${place.name}`;
     if (where.getComputedTextLength() > room) where.textContent = `Above ${place.name}`;
     const long = where.getComputedTextLength();

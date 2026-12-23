@@ -1,6 +1,6 @@
 ---
 title: "Vulnerable dependencies"
-description: "One unpatched open source package was behind the Equifax breach. How to find yours first."
+description: "One outdated piece of open source software led to the Equifax breach. Here's how that happens, and how to check your own."
 topic: Security
 art: /assets/art/dependencies.svg
 ---
