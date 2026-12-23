@@ -5,7 +5,7 @@ topic: AI
 art: /assets/art/hourglass.svg
 ---
 
-It's been more than five years since I posted here. The last time was October 2021, about a year before ChatGPT came out. Since then, I put my head down and focused on my career and some personal things, and I didn't realize how much the ground had moved while I was gone until I sat down to update this site. The contrast was so evident between the process now and what I remember needing to do last go around.
+It's been more than five years since I posted here. The last time was October 2021, about a year before ChatGPT came out. Since then, I put my head down and focused on my career and some personal things, and I didn't realize how much the technology landscape had shifted beneath my feet until I sat down to update this site. The contrast was so evident between the process now and what I remember needing to do last go around.
 
 ## Six years ago vs. an hour
 
