@@ -17,7 +17,7 @@ I use [PostHog](https://posthog.com/privacy), an analytics service that stores d
 
 - The pages you view, what you click, and how you scroll and move your mouse
 - The site that sent you here, if there was one
-- Your browser, device type and screen size
+- Your browser, device type and screen size, and how quickly pages load for you
 - Your approximate location, such as your city, estimated from your IP address
 
 PostHog is set to discard your IP address after estimating your location, so it isn't kept with your visit. A random ID is saved in your browser so repeat visits can be counted. I don't use cookies or record your screen, and I don't try to work out who you are.
