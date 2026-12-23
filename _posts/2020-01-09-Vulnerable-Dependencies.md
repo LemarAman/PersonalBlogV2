@@ -38,7 +38,7 @@ Equifax was breached through [CVE-2017-5638](https://news.apache.org/foundation/
 
 Triggered by sending a malicious XML POST payload with the “Content-Type” header set to “application/xml”.
 
-<script src="https://gist.github.com/riyazwalikar/473054c92463f24dfa763d263d95fca5.js"></script>
+[See Riyaz's sample payload on GitHub](https://gist.github.com/riyazwalikar/473054c92463f24dfa763d263d95fca5){:target="_blank" rel="noopener"}
 
 
 Equipped with adequate payload the vulnerability allows code execution on the server. Code executed doesn't block the parent thread as it uses the `java.lang.ProcessBuilder` class. Executing time delay commands dont help.
@@ -50,7 +50,7 @@ So, send network packets to a self-controlled server. Linux, `wget` or `curl`. W
 
 The `ping` command in this payload will send 10 ICMP requests to the server running `tcpdump`.
 
-<script src="https://gist.github.com/riyazwalikar/1d8c73bcfe1ddea3d299dd8a8d0c431a.js"></script>
+[See Riyaz's ping test on GitHub](https://gist.github.com/riyazwalikar/1d8c73bcfe1ddea3d299dd8a8d0c431a){:target="_blank" rel="noopener"}
 
 Run the following tcpdump command on your server.
 
@@ -60,7 +60,7 @@ Run the following tcpdump command on your server.
 
 So it's established the application is vulnerable, open up calc via shell commands to the server.
 
-<script src="https://gist.github.com/riyazwalikar/ae4e235d1cbe0b3eb9bf9d7b37c31450.js"></script>
+[See Riyaz's calculator test on GitHub](https://gist.github.com/riyazwalikar/ae4e235d1cbe0b3eb9bf9d7b37c31450){:target="_blank" rel="noopener"}
 
 ![Calc](/assets/pics/processexplorer.jpg){: .align-center}
 <center>Java process popped calc. voilà.</center>

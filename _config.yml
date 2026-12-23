@@ -28,6 +28,9 @@ defaults:
     values:
       layout: post
 
+include:
+  - .well-known
+
 exclude:
   - Gemfile
   - Gemfile.lock
