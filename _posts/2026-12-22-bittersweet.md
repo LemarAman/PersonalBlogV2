@@ -1,6 +1,6 @@
 ---
 title: "An hour, and a little bit of grief"
-description: "I rebuilt my website with AI, and it came out better than the one I made by hand. I'm happy about it, and a little sad too."
+description: "Years ago I spent many hours on a website that came out just okay. This one took an hour, and it's far more elegant."
 topic: AI
 art: /assets/art/hourglass.svg
 ---
