@@ -29,7 +29,7 @@ Even so, I'm proud of what I've built with AI, and not just this site. The last 
 
 ## Where I draw the line
 
-To be truthful, there isn't really any area where I refuse to use AI, with the possible exception of art. I recently came across a blues song that really resonated with me, and then I found out the artist was completely fabricated with AI. It felt icky, and I haven't listened to it since, even though my first reaction was that it was a good tune. I don't even want to dignify it with a shout-out here. I'm not entirely sure why that bothers me when an AI-assisted website doesn't, but I think it comes down to the line between utility and humanity. A website has a job to do, and the blues is supposed to come from somebody who lived it.
+To be truthful, there isn't really any area where I refuse to use AI, with the possible exception of art. I recently came across a blues song that really resonated with me, and then I found out the artist was completely fabricated with AI. It felt icky, and I haven't listened to it since, even though my first reaction was that it was a good tune. I don't even want to dignify it with a shout-out here. I'm not entirely sure why that bothers me when an AI-assisted website doesn't, but I think it comes down to the line between utility and humanity. A website has a job to do, and the blues are supposed to come from somebody who lived it.
 
 ## Most people are asking too little
 
