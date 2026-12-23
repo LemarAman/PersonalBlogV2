@@ -1,0 +1,35 @@
+---
+layout: base
+---
+<img class="banner" src="/assets/pics/banner-1400.webp" srcset="/assets/pics/banner-1400.webp 1400w, /assets/pics/banner-2800.webp 2800w" sizes="100vw" alt="Diagonal panels of deep space photographs: nebulae, a spiral galaxy, the Moon and Andromeda" width="2800" height="776">
+<main id="main" class="wrap">
+<section class="intro">
+<div>
+<h1>Making sense of AI, security and money.</h1>
+<p>I'm Lemar, an LA native who works in tech. I take the complicated stuff and put it in plain English. Now and then I write about the universe too.</p>
+<p><a class="more" href="/about/">More about me</a></p>
+</div>
+<figure id="sky" hidden>
+<div></div>
+<figcaption><span class="where">Finding your sky</span><span class="when-now">&nbsp;</span></figcaption>
+</figure>
+</section>
+<section id="writing">
+<div class="bar">
+<h2>Writing</h2>
+<div class="filters" role="group" aria-label="Filter by topic" hidden>
+<button type="button" aria-pressed="true" data-topic="">All</button>
+{% assign topics = site.posts | map: "topic" | uniq %}{% for t in topics %}<button type="button" aria-pressed="false" data-topic="{{ t }}">{{ t }}</button>
+{% endfor %}</div>
+</div>
+<ul class="posts">
+{% for post in site.posts %}<li data-topic="{{ post.topic }}"><a href="{{ post.url }}">
+<img class="panel" src="{{ post.art }}" alt="" width="184" height="140" loading="lazy">
+<div><h3>{{ post.title }}</h3><p>{{ post.description }}</p></div>
+<div class="when"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %Y" }}</time><span class="topic {{ post.topic | downcase }}">{{ post.topic }}</span></div>
+</a></li>
+{% endfor %}</ul>
+</section>
+</main>
+<script src="/assets/js/sky.js?v={{ site.time | date: '%s' }}" defer></script>
+<script src="/assets/js/filter.js?v={{ site.time | date: '%s' }}" defer></script>
