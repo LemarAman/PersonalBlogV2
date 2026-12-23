@@ -33,7 +33,7 @@ To be truthful, there isn't really any area where I refuse to use AI, with the p
 
 ## Most people are asking too little
 
-In my experience, businesses aren't adopting AI as fast as I initially thought they would. There's some anti-AI sentiment out there, but more often I think people just haven't seen what it's capable of, or how quickly and how well it can do it.
+I expected businesses to adopt AI faster than they have, and while I do run into some general anti-AI sentiment, I think people largely just haven't seen what it can do, or how fast, or how well.
 
 Most people use it for pretty standard requests, and the most impressive thing I've seen it do is look at a situation or a workflow holistically. You can tell it your objective and ask if there's a more efficient or pragmatic way to get there, or you can ask it something more personal, like this:
 
