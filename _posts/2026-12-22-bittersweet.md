@@ -5,7 +5,7 @@ topic: AI
 art: /assets/art/hourglass.svg
 ---
 
-It's been more than five years since I last posted here. The last one was October 2021, about a year before ChatGPT came out, and since then I've been focused on my career and some personal endeavors while the landscape of technology changed dramatically around me. I don't think I appreciated how much until I sat down to update this website.
+It's been more than five years since I posted here. The last time was October 2021, about a year before ChatGPT came out. Since then, I put my head down and focused on my career and some personal things, and I didn't realize how much the ground had moved while I was gone until I sat down to update this site. The contrast was so evident between the process now and what I remember needing to do last go around.
 
 ## Six years ago vs. an hour
 
@@ -25,11 +25,11 @@ I keep thinking about the people who used to draw plans by hand, bent over huge 
 
 ## What I'm proud of
 
-Even so, I'm proud of what I've built with AI, and not just this site. The last five years have been about getting familiar with the day-to-day tech needs of businesses, which is a lot of switches, firewalls and servers that nobody really teaches you about in college. What I've come to value more is the people side of it. Technology can be so elitist at times, and being able to sit down with someone, understand what they already know and break the rest down in plain terms has mattered more than any piece of hardware I've learned. The people I get to help are incredibly intelligent and capable in their own right, and I'm extremely proud of whatever part I've played in making technology work for them.
+Even so, I'm proud of what I've built with AI, and not just this site. The last five years have been about getting familiar with the day-to-day tech needs of businesses, which is a lot of switches, firewalls and servers that nobody really teaches you about in academia. What I've come to value more is the people side of it. Technology can be so elitist at times, and being able to sit down with someone, understand what they already know and break the rest down in plain terms has mattered more than any piece of hardware I've learned. The people I get to help are incredibly intelligent and capable in their own right, and I'm extremely proud of whatever part I've played in making technology work for them.
 
 ## Where I draw the line
 
-To be truthful, there isn't really any area where I refuse to use AI, with the possible exception of art. I recently came across a blues song that really resonated with me, and then I found out the artist was completely fabricated with AI. It felt icky, and I haven't listened to it since, even though my first reaction was that it was a good tune. I don't even want to dignify it with a shout-out here. I'm not entirely sure why that bothers me when an AI-assisted website doesn't, but I think it's because the blues is supposed to come from somebody who lived it.
+To be truthful, there isn't really any area where I refuse to use AI, with the possible exception of art. I recently came across a blues song that really resonated with me, and then I found out the artist was completely fabricated with AI. It felt icky, and I haven't listened to it since, even though my first reaction was that it was a good tune. I don't even want to dignify it with a shout-out here. I'm not entirely sure why that bothers me when an AI-assisted website doesn't, but I think it comes down to the line between utility and humanity. A website has a job to do, and the blues is supposed to come from somebody who lived it.
 
 ## Most people are asking too little
 
@@ -43,11 +43,11 @@ You can gain a lot of insight from purely just asking, although you'll probably 
 
 ## Bubble or the real thing?
 
-I'm extremely bullish on AI, and I'll admit that's probably colored by what I do for a living. I don't think it's going away, and the vast majority of my own positions are focused on it. Picks and shovels are one aspect of that, but I think the hyperscalers are where we're really going to see evolution, and I expect robotics to excel too. I could be wrong, and maybe it's the small and mid caps that become hyper productive once they implement it properly. The question is how you do that at scale, inside ordinary businesses with their own workflows, and I don't think anyone has fully figured that out yet.
+I'm extremely bullish on AI, and I'll admit that's probably colored by what I do for a living. I don't think it's going away, and the vast majority of my own positions are focused on it. Picks and shovels are one aspect of that, but I think the hyperscalers are where we're really going to see evolution, and I expect robotics to excel too. I could be wrong, and maybe it's the small and mid caps that become hyper productive once they implement it properly. The question is how you do that at scale, inside ordinary businesses with their own workflows, and I don't think anyone has fully figured that out yet, which is why we're seeing AI companies send out forward deployed engineers, who work right alongside a business to make it fit.
 
 I'm certainly not a doomer, but I do think we have to listen to the professionals who are saying we need safeguards. It's just hard not to question the motivations when someone is talking about governance and advertising their own brand of AI in the same breath.
 
-If you want a prediction you can hold me to, **I think most small businesses will pay for AI the way they pay for internet by 2031**, and it'll be pretty evident which ones waited too long. So hop on the boat, or get left behind.
+Fast forward to 2031, and **I think most small businesses will pay for AI the way they pay for internet**, and it'll be pretty evident which ones waited too long. So, my .02: hop on the boat, or play catch-up later on.
 
 ## If you feel behind
 
