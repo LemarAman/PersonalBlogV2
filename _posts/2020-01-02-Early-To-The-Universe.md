@@ -5,7 +5,7 @@ topic: Space
 art: /assets/art/universe.svg
 ---
 
-![Beyond](/assets/pics/earths.jpg "Parallel Earths"){: .align-center}
+![A living blue world in the foreground, with younger planets still forming in a line toward their star](/assets/pics/early-worlds.webp){: width="2160" height="960"}
 
 ## Maybe someone a trillion years from now will read this.
 {: .text-center}
