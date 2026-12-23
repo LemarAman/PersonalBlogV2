@@ -1,8 +1,8 @@
 ---
 title: "An hour, and a little bit of grief"
-description: "The first version of this site took me many hours. This time it took about one, and I have mixed feelings about that."
+description: "I rebuilt my website with AI, and it came out better than the one I made by hand. I'm happy about it, and a little sad too."
 topic: AI
-art: /assets/art/compass.svg
+art: /assets/art/hourglass.svg
 ---
 
 It's been more than five years since I last posted here. The last one was October 2021, about a year before ChatGPT came out, and since then I've been focused on my career and some personal endeavors while the landscape of technology changed dramatically around me. I don't think I appreciated how much until I sat down to update this website.
