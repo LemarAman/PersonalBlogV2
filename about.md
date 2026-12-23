@@ -5,7 +5,7 @@ permalink: /about/
 description: Who I am, and what this site is for.
 ---
 
-# Hi, I'm Lemar.
+# I'm Lemar.
 
 An LA native with a background in computer science, I found my way into account management, where I get to work with people who have all kinds of comfort levels with technology. I try to make it a little easier for them, and I learn a lot from them along the way.
 
