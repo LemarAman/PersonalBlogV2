@@ -9,7 +9,7 @@ description: Who I am, and what this site is for.
 
 An LA native with a background in computer science, I found my way into account management, where I get to work with people who have all kinds of comfort levels with technology. I try to make it a little easier for them, and I learn a lot from them along the way.
 
-This site is where I write things down as I figure them out. Lately that's mostly AI, and Claude in particular, along with security, markets and sometimes astronomy. I won't get everything right, so if you see something differently, I'd like to hear about it. [Send me an email](mailto:lemaraman@protonmail.com).
+I use this site to think out loud. Lately that's mostly about AI, and Claude in particular, along with security, markets and sometimes astronomy. I won't get everything right, so if you see something differently, I'd like to hear about it. [Send me an email](mailto:lemaraman@protonmail.com).
 
 ---
 
