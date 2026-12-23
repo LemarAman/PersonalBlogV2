@@ -17,14 +17,14 @@ layout: base
 <h2>Writing</h2>
 <div class="filters" role="group" aria-label="Filter by topic" hidden>
 <button type="button" aria-pressed="true" data-topic="">All</button>
-{% assign topics = site.posts | map: "topic" | uniq %}{% for t in topics %}<button type="button" aria-pressed="false" data-topic="{{ t }}">{{ t }}</button>
+{% assign topics = site.posts | map: "topic" | join: ", " | split: ", " | uniq %}{% for t in topics %}<button type="button" aria-pressed="false" data-topic="{{ t }}">{{ t }}</button>
 {% endfor %}</div>
 </div>
 <ul class="posts">
 {% for post in site.posts %}<li data-topic="{{ post.topic }}"><a href="{{ post.url }}">
 <img class="panel" src="{{ post.art }}" alt="" width="184" height="140" loading="lazy">
 <div><h3>{{ post.title }}</h3><p>{{ post.description }}</p></div>
-<div class="when"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %Y" }}</time><span class="topic {{ post.topic | downcase }}">{{ post.topic }}</span></div>
+<div class="when"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %Y" }}</time><span>{% assign tags = post.topic | split: ", " %}{% for t in tags %}<span class="topic {{ t | downcase }}">{{ t }}</span>{% unless forloop.last %}, {% endunless %}{% endfor %}</span></div>
 </a></li>
 {% endfor %}</ul>
 </section>

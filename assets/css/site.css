@@ -117,3 +117,17 @@ h1, h2, h3, h4 { font-family: var(--display); font-weight: 600; line-height: 1.2
 .plain h1 { font-size: clamp(32px, 3.6vw, 46px); margin-bottom: .5em; }
 .plain h2 { font-size: 24px; margin-bottom: .5em; }
 .topic.ai { color: #8fdcc6; }
+
+/* scroll box listing attacks */
+.prose .attacks { height: min(460px, 70vh); overflow-y: auto; overscroll-behavior: contain; background: #131722; border: 1px solid var(--rule); scrollbar-color: #5b6a90 transparent; line-height: 1.5; }
+.prose .attacks h3 { position: sticky; top: 0; margin: 0; padding: 12px 20px; background: var(--raise); font-size: 18px; }
+.prose .attacks ul { list-style: none; margin: 0; padding: 0 20px; }
+.prose .attacks li { display: grid; grid-template-columns: 60px minmax(0, 1fr) auto; gap: 4px 16px; margin: 0; padding: 16px 0; border-top: 1px solid var(--rule); }
+.prose .attacks li:first-child { border-top: 0; }
+.prose .attacks .day { color: var(--rose); }
+.prose .attacks p { margin: 2px 0 0; font-size: 17px; }
+.prose .attacks a { font-size: 15px; }
+@media (max-width: 760px) {
+  .prose .attacks li { grid-template-columns: 56px minmax(0, 1fr); }
+  .prose .attacks li a { grid-column: 2; justify-self: start; }
+}

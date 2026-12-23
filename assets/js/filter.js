@@ -5,6 +5,6 @@
   group.hidden = false;
   buttons.forEach((button) => button.addEventListener('click', () => {
     buttons.forEach((b) => b.setAttribute('aria-pressed', String(b === button)));
-    rows.forEach((row) => { row.hidden = Boolean(button.dataset.topic) && row.dataset.topic !== button.dataset.topic; });
+    rows.forEach((row) => { row.hidden = Boolean(button.dataset.topic) && !row.dataset.topic.split(', ').includes(button.dataset.topic); });
   }));
 })();
