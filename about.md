@@ -5,13 +5,11 @@ permalink: /about/
 description: Who I am, and what this site is for.
 ---
 
-# I'm Lemar.
+# Hi, I'm Lemar.
 
-I'm a Los Angeles native. After earning my computer science degree, I moved into account management, working in a variety of professional environments with people at every level of technical literacy. I help them make technology a natural part of how they do business.
+I studied computer science and ended up in account management, where I get to work with people who have all kinds of comfort levels with technology. I try to make it a little easier for them, and I learn a lot from them along the way.
 
-This site is where I follow my own curiosity. Lately that's mostly AI, and Claude in particular. You'll also find security, markets and the occasional detour into space.
-
-Want to talk about any of it? [Send me an email](mailto:lemaraman@protonmail.com).
+This site is where I write things down as I figure them out. Lately that's mostly AI, and Claude in particular, along with security, markets and the occasional detour into space. I won't get everything right, so if you see something differently, I'd like to hear about it. [Send me an email](mailto:lemaraman@protonmail.com).
 
 ---
 

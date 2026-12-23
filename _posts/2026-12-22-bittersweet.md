@@ -1,5 +1,5 @@
 ---
-title: "The bittersweet end of the hard way"
+title: "An hour, and a little bit of grief"
 description: "The first version of this site took me many hours. This time it took about one, and I have mixed feelings about that."
 topic: AI
 art: /assets/art/compass.svg
