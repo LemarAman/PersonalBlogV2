@@ -131,3 +131,5 @@ h1, h2, h3, h4 { font-family: var(--display); font-weight: 600; line-height: 1.2
   .prose .attacks li { grid-template-columns: 56px minmax(0, 1fr); }
   .prose .attacks li a { grid-column: 2; justify-self: start; }
 }
+.topic.life { color: #f4a37c; }
+.prose video.tall { display: block; width: min(100%, 420px); height: auto; margin: 32px auto; background: #131722; }
