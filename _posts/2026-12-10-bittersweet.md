@@ -45,7 +45,7 @@ You can gain a lot of insight from purely just asking, although you'll probably 
 
 I'm extremely bullish on AI, and I'll admit that's probably colored by what I do for a living. I don't think it's going away, and the vast majority of my own positions are focused on it. Picks and shovels are one aspect of that, but I think the hyperscalers are where we're really going to see evolution, and I expect robotics to excel too. I could be wrong, and maybe it's the small and mid caps that become hyper productive once they implement it properly. The question is how you do that at scale, inside ordinary businesses with their own workflows, and I don't think anyone has fully figured that out yet, which is why we're seeing AI companies send out forward deployed engineers, who work right alongside a business to make it fit.
 
-I'm certainly not a doomer, but I do think we have to listen to the professionals who are saying we need safeguards. It's just hard not to question the motivations when someone is talking about governance and advertising their own brand of AI in the same breath.
+I'm certainly not a doomer, but I do think the people calling for safeguards are right. It's fair to question the motivation when they're also advertising their own AI, but two things can be true at once. We need governance, and we need optimization.
 
 Fast forward to 2031, and **I think most small businesses will pay for AI the way they pay for internet**, and it'll be pretty evident which ones waited too long. So, my .02: hop on the boat, or play catch-up later on.
 
