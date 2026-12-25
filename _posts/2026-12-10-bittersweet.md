@@ -21,7 +21,7 @@ I took a lot of pride in that old site because I built it of my own volition, wi
 
 ![A drafting table under a lamp. The left half of the bridge on the plan is drawn by hand, and the right half has become a network of stars](/assets/art/drafting-table.svg){: width="1440" height="620"}
 
-I keep thinking about the people who used to draw plans by hand, bent over huge sheets of paper at drafting tables, and how competent they must have been by the time CAD came along and changed the job entirely. I think a large swath of people are experiencing that now in their own lane, and for better or for worse, it's an exciting time.
+I keep thinking about the people who used to draw plans by hand, bent over huge sheets of paper at drafting tables, and how competent they must have been by the time CAD came along and changed the job entirely. I think a large swath of people are experiencing that now in their own lane. A lot of those same people are anxious about being dislodged from those lanes, and all I can recommend is getting proficient with AI, so you can put it to better use in the work you already know.
 
 ## What I'm proud of
 
