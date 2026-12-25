@@ -1,6 +1,6 @@
 ---
 title: "Good morning"
-description: "2027 is the year I get my espresso dialed in."
+description: "Still dialing in the espresso. Check back in 2027."
 topic: Life
 art: /assets/art/morning.svg
 ---
