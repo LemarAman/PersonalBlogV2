@@ -47,6 +47,6 @@ I can also see why they'd keep quiet. People are already anxious and living payc
 
 ## One question
 
-If I could ask them one question, it would be: what almost ended you, and how did you get past it? Anyone who can make it all the way here had to survive their own inventions first, and I'd love to know how they did it.
+If I could ask them one question, it would be: what almost ended you, and how did you get past it? There's an old puzzle called the [Fermi paradox](https://www.smithsonianmag.com/blogs/smithsonian-books/2024/04/25/where-is-everybody-in-our-universe/){:target="_blank" rel="noopener"}, which asks why we haven't heard from anybody in a universe this big. One possible answer is the [Great Filter](https://www.astronomy.com/science/the-great-filter-a-possible-solution-to-the-fermi-paradox/){:target="_blank" rel="noopener"}, the idea that somewhere along the way there's a hurdle almost nobody gets past, and it could even be something they invented themselves. Anyone who made it all the way here got past theirs, and I'd love to know how, because ours could still be ahead of us.
 
 You don't have to believe any of this, just keep an open mind. We get so caught up in the day-to-day that we forget to look up, and we forget how small we are. So the next time you're outside at night, take a minute. Worst case, you get to see the stars. Best case, you get your own blimp story.
