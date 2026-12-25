@@ -19,17 +19,41 @@ I have no direct evidence, just the sheer size of the place. There are somewhere
 
 Nobody has found anything yet, but the way scientists go about it is really clever.
 
+<div class="seek" markdown="1">
+<img class="panel" src="/assets/art/seek-shadow.svg" alt="A small dark planet crossing a glowing star, with a line below that dips as the light drops" width="184" height="140" loading="lazy">
+
 **Watching for shadows.** A planet the size of Jupiter dims a star like our Sun by about 1% when it passes in front. Tabby's Star was caught dimming by as much as 22%, with no pattern to it, and people seriously asked whether something had been built around it. The best answer today is [dust](https://www.washington.edu/news/2018/01/03/space-dust-not-aliens-two-uw-astronomers-assist-in-new-research-on-mysterious-star/){:target="_blank" rel="noopener"}.
+</div>
+
+<div class="seek" markdown="1">
+<img class="panel" src="/assets/art/seek-air.svg" alt="Starlight passing through the edge of a planet and fanning into colors, with dark gaps where gases blocked it" width="184" height="140" loading="lazy">
 
 **Smelling the air.** Starlight passing through a planet's atmosphere picks up a fingerprint of the gases in it. On K2-18b, about 120 light-years away, one team thinks they've spotted a gas that on Earth comes mostly from tiny living things in the ocean, though [others aren't convinced](https://spacedaily.com/t-k2-18b-dimethyl-sulfide-detection-abiotic-chemistry/){:target="_blank" rel="noopener"}.
+</div>
+
+<div class="seek" markdown="1">
+<img class="panel" src="/assets/art/seek-city.svg" alt="The dark side of a planet, dotted with golden city lights" width="184" height="140" loading="lazy">
 
 **Looking for city lights.** One study worked out that a big enough space telescope could [pick up city lights](https://arxiv.org/abs/2105.09990){:target="_blank" rel="noopener"} on the planet next door, as long as they were about twelve times brighter than ours. That telescope hasn't been built yet.
+</div>
+
+<div class="seek" markdown="1">
+<img class="panel" src="/assets/art/seek-heat.svg" alt="A star half covered in dark panels, glowing red with heat" width="184" height="140" loading="lazy">
 
 **Feeling for heat.** A civilization that covered its star in solar panels would give off a lot of leftover heat. Out of about five million stars, [seven looked odd](https://arxiv.org/abs/2405.02927){:target="_blank" rel="noopener"}, but [distant galaxies behind them](https://arxiv.org/abs/2607.25701){:target="_blank" rel="noopener"} are probably to blame.
+</div>
+
+<div class="seek" markdown="1">
+<img class="panel" src="/assets/art/seek-visitor.svg" alt="A comet passing over a radio dish that is listening to it" width="184" height="140" loading="lazy">
 
 **Checking the visitors.** When an object from another star system came through in 2025, astronomers [listened for a broadcast](https://seti.berkeley.edu/atlas){:target="_blank" rel="noopener"}. They heard nothing, and it looks like a comet, but I'm glad somebody checked.
+</div>
+
+<div class="seek" markdown="1">
+<img class="panel" src="/assets/art/seek-call.svg" alt="The Sun, the Earth and a distant star in a straight line, with a signal coming from the star" width="184" height="140" loading="lazy">
 
 **Guessing when they'd call.** This one is my favorite. If you and a friend agreed to meet in New York but never picked a time or place, you might both try Grand Central at noon, just because it's the obvious guess. [SETI researchers](https://www.seti.org/news/when-should-we-listen-for-alien-signals/){:target="_blank" rel="noopener"} are doing the same with the sky. Once a year, as seen from certain stars, the Earth crosses right in front of the Sun, and if anyone there is watching, that's the obvious moment to say hello. So that's when we listen.
+</div>
 
 ## Have they been here?
 

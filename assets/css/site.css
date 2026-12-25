@@ -132,3 +132,12 @@ h1, h2, h3, h4 { font-family: var(--display); font-weight: 600; line-height: 1.2
 }
 .topic.life { color: #4fa85c; }
 .prose video.tall { display: block; width: min(100%, 420px); height: auto; margin: 32px auto; background: #131722; }
+
+/* small illustration beside a paragraph */
+.prose .seek { display: grid; grid-template-columns: 184px minmax(0, 1fr); gap: 0 32px; align-items: center; margin: 32px 0; }
+.prose .seek p { margin: 0; }
+.prose .seek .panel { width: 184px; height: 140px; margin: 0; }
+@media (max-width: 760px) {
+  .prose .seek { display: flow-root; margin: 28px 0; }
+  .prose .seek .panel { float: left; width: 131px; height: 100px; margin: 4px 16px 6px 0; }
+}
