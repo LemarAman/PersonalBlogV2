@@ -1,5 +1,5 @@
 ---
-title: "My thoughts on UFOs and aliens"
+title: "The UAP/UFO and alien phenomenon"
 description: "A black blimp at three in the morning, and how we're actually searching for life out there."
 topic: Space
 art: /assets/art/blimp.svg
