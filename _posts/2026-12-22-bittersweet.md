@@ -1,7 +1,7 @@
 ---
 title: "An hour, and a little bit of grief"
 description: "Years ago, I spent many hours on this website and it came out kind of laughable. Then one hour with AI produced something far more elegant and beautiful."
-topic: AI
+topic: Tech
 art: /assets/art/hourglass.svg
 ---
 

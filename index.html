@@ -17,7 +17,7 @@ layout: base
 <h2>Writing</h2>
 <div class="filters" role="group" aria-label="Filter by topic" hidden>
 <button type="button" aria-pressed="true" data-topic="">All</button>
-{% assign topics = site.posts | map: "topic" | join: ", " | split: ", " | uniq %}{% for t in topics %}<button type="button" aria-pressed="false" data-topic="{{ t }}">{{ t }}</button>
+{% assign topics = "Tech, Markets, Space, Life" | split: ", " %}{% for t in topics %}<button type="button" aria-pressed="false" data-topic="{{ t }}">{{ t }}</button>
 {% endfor %}</div>
 </div>
 <ul class="posts">

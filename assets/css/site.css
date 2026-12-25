@@ -50,7 +50,7 @@ h1, h2, h3, h4 { font-family: var(--display); font-weight: 600; line-height: 1.2
 .posts a:hover h3 { color: var(--gold); }
 .posts a:hover .panel { filter: brightness(1.25); }
 .when { display: grid; gap: 4px; font-size: 15px; color: var(--soft); }
-.topic.security { color: var(--blue); } .topic.markets { color: var(--gold); } .topic.space { color: var(--rose); }
+.topic.tech { color: var(--blue); } .topic.markets { color: var(--gold); } .topic.space { color: var(--rose); }
 
 .post-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px; padding: 40px 0 32px; border-bottom: 1px solid var(--rule); margin-bottom: 36px; }
 .article { max-width: 784px; }
@@ -116,7 +116,6 @@ h1, h2, h3, h4 { font-family: var(--display); font-weight: 600; line-height: 1.2
 .plain { padding-top: 40px; }
 .plain h1 { font-size: clamp(32px, 3.6vw, 46px); margin-bottom: .5em; }
 .plain h2 { font-size: 24px; margin-bottom: .5em; }
-.topic.ai { color: #8fdcc6; }
 
 /* scroll box listing attacks */
 .prose .attacks { height: min(460px, 70vh); overflow-y: auto; overscroll-behavior: contain; background: #131722; border: 1px solid var(--rule); scrollbar-color: #5b6a90 transparent; line-height: 1.5; }

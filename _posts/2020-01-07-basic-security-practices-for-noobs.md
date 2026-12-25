@@ -1,7 +1,7 @@
 ---
 title: "A basic privacy guide"
 description: "Password managers, two-factor and backups, explained for people who have better things to do."
-topic: Security
+topic: Tech
 art: /assets/art/privacy.svg
 updated: December 2026
 ---

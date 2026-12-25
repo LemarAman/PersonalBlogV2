@@ -1,7 +1,7 @@
 ---
 title: "Black October never ended"
 description: "What RuneScape scammers taught me about getting through the worst few months of hacking I can remember."
-topic: AI, Security
+topic: Tech
 art: /assets/art/eclipse.svg
 ---
 

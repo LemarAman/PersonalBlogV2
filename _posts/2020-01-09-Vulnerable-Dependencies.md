@@ -1,7 +1,7 @@
 ---
 title: "Vulnerable dependencies"
 description: "One outdated piece of open source software led to the Equifax breach."
-topic: Security
+topic: Tech
 art: /assets/art/dependencies.svg
 ---
 
