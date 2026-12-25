@@ -5,11 +5,11 @@ topic: Space
 art: /assets/art/blimp.svg
 ---
 
-About fifteen years ago I was working overnight security at the north end of the San Fernando Valley, and around two or three in the morning I looked up and saw a giant blimp, all black, low and moving really slowly. It didn't freak me out, it was more like, whoa, what is that?
+About fifteen years ago I was working overnight security at the north end of the San Fernando Valley, and around two or three in the morning I looked up and saw a giant blimp, all black, low and moving really slowly. It didn't freak me out, because while it was obviously out of the ordinary, it wasn't some clear-cut UFO. It was more like, whoa, what is that?
 
 I told a few people and it didn't really land, which I get, because "I saw a giant black blimp at three in the morning" is not a sentence that does you any favors.
 
-Years later I came across something that convinced me it was a military project, so no, I don't think I saw aliens. But I've never forgotten what it felt like to look up and have no idea what I was looking at.
+Years later I came across something that convinced me it was a military project, but I've never forgotten what it felt like to look up and have no idea what I was looking at.
 
 ## Why I think we have company
 
