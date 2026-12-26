@@ -1,15 +1,11 @@
----
-layout: base
-title: Page not found
-permalink: /404.html
-sitemap: false
----
-<main id="main" class="wrap plain">
-<div class="prose">
-<h1>Nothing out here but space.</h1>
-<p>That page doesn't exist, or it drifted off somewhere. <a href="/">Head back home</a>, or try one of these:</p>
-<ul>
-{% for post in site.posts limit: 3 %}<li><a href="{{ post.url }}">{{ post.title }}</a></li>
-{% endfor %}</ul>
-</div>
-</main>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Offline</title>
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#1a1e29;color:#e8e9ee;font:20px/1.5 system-ui,sans-serif}</style>
+</head>
+<body><p>This site is offline.</p></body>
+</html>

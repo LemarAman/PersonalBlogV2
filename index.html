@@ -1,33 +1,11 @@
----
-layout: base
----
-<img class="banner" src="/assets/pics/banner-1400.webp" srcset="/assets/pics/banner-1400.webp 1400w, /assets/pics/banner-2800.webp 2800w" sizes="100vw" alt="Diagonal panels of deep space photographs: nebulae, a spiral galaxy, the Moon and Andromeda" width="2800" height="776">
-<main id="main" class="wrap">
-<section class="intro">
-<div>
-<h1><span>Tech and market notes from me,</span> <span>with the occasional detour into space.</span></h1>
-<p><a class="more" href="/about/">More about me</a></p>
-</div>
-<figure id="sky" hidden>
-<div></div>
-</figure>
-</section>
-<section id="writing">
-<div class="bar">
-<h2>Writing</h2>
-<div class="filters" role="group" aria-label="Filter by topic" hidden>
-<button type="button" aria-pressed="true" data-topic="">All</button>
-{% assign topics = "Tech, Markets, Space, Life" | split: ", " %}{% for t in topics %}<button type="button" aria-pressed="false" data-topic="{{ t }}">{{ t }}</button>
-{% endfor %}</div>
-</div>
-<ul class="posts">
-{% for post in site.posts %}<li data-topic="{{ post.topic }}"><a href="{{ post.url }}">
-<img class="panel" src="{{ post.art }}" alt="" width="184" height="140" loading="lazy">
-<div><h3>{{ post.title }}</h3>{% if post.description %}<p>{{ post.description }}</p>{% endif %}</div>
-<div class="when"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %Y" }}</time><span>{% assign tags = post.topic | split: ", " %}{% for t in tags %}<span class="topic {{ t | downcase }}">{{ t }}</span>{% unless forloop.last %}, {% endunless %}{% endfor %}</span></div>
-</a></li>
-{% endfor %}</ul>
-</section>
-</main>
-<script src="/assets/js/sky.js?v={{ site.time | date: '%s' }}" defer></script>
-<script src="/assets/js/filter.js?v={{ site.time | date: '%s' }}" defer></script>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Offline</title>
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#1a1e29;color:#e8e9ee;font:20px/1.5 system-ui,sans-serif}</style>
+</head>
+<body><p>This site is offline.</p></body>
+</html>
